@@ -46,6 +46,8 @@ Text.normalize("   "); // throws BlankInputException ("input is blank")
 
 ## How to verify
 
+The release build (sources and javadoc jars, no upload) runs with `mvn -Prelease verify`.
+
 Run `make ci` from the repository root. It runs the same gate as the factory and CI, and it must pass before a pull request.
 
 ## License
