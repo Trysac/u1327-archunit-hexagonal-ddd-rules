@@ -9,4 +9,5 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- Add `HexagonalRules` and `HexagonalLayout`: six ArchUnit rules for hexagonal architecture and DDD, with compliant and violating samples under `src/test`.
 - Initial project structure from the factory utility template.
